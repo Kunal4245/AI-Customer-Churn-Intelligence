@@ -1,0 +1,53 @@
+Feature,Importance
+num__IsLongTermContract,0.055716716921926535
+cat__Contract_Month-to-month,0.04590078441591776
+num__tenure,0.03942543444136434
+cat__InternetService_Fiber optic,0.0346807710703986
+cat__TechSupport_No,0.025751844341459953
+cat__Contract_Two year,0.025629758785673133
+cat__OnlineSecurity_No,0.024718976741424332
+cat__TenureGroup_0-12 Months,0.024165473622285463
+num__TotalCharges,0.02298654185217037
+cat__PaymentMethod_Electronic check,0.022155913364702382
+num__MonthlyCharges,0.017682980312177285
+cat__InternetService_DSL,0.015067064041325327
+num__AverageMonthlySpend,0.014948849397693476
+cat__TenureGroup_49-72 Months,0.010668621520061866
+cat__OnlineSecurity_Yes,0.008838656166282221
+cat__PaperlessBilling_No,0.008717863567466549
+cat__OnlineBackup_No,0.008357161951323952
+cat__PaperlessBilling_Yes,0.008208225538368525
+cat__OnlineBackup_No internet service,0.006283848593594508
+cat__StreamingMovies_No internet service,0.005868333211343679
+cat__StreamingTV_Yes,0.005826520879738846
+cat__DeviceProtection_No,0.005525875557912189
+cat__TechSupport_Yes,0.005358302316566835
+cat__StreamingMovies_Yes,0.005294296224141095
+cat__TechSupport_No internet service,0.005252195028532299
+cat__MultipleLines_No,0.004906578140887803
+cat__InternetService_No,0.004836664348239596
+cat__Contract_One year,0.004824275086262875
+cat__OnlineSecurity_No internet service,0.004234575029475859
+cat__StreamingMovies_No,0.004231978511211986
+cat__StreamingTV_No internet service,0.004196450208450338
+num__SeniorCitizen,0.004034391569644576
+num__ServicesCount,0.003870081542562706
+cat__MultipleLines_Yes,0.0038222394506355114
+cat__PaymentMethod_Credit card (automatic),0.0037250971787545057
+cat__StreamingTV_No,0.0035751594334470014
+cat__DeviceProtection_No internet service,0.0034608419527878635
+cat__PaymentMethod_Mailed check,0.003140733410547717
+cat__OnlineBackup_Yes,0.0031137028956528456
+cat__Dependents_No,0.003025992041188898
+cat__TenureGroup_25-48 Months,0.0029568084734170946
+cat__PaymentMethod_Bank transfer (automatic),0.002832187548705144
+cat__Dependents_Yes,0.0027619691054442106
+cat__gender_Male,0.0022892132489957698
+cat__gender_Female,0.0022021215818834265
+cat__Partner_Yes,0.0018130066169160487
+cat__Partner_No,0.0017940650592634133
+cat__PhoneService_No,0.0015883110544347937
+cat__MultipleLines_No phone service,0.0015372385624182019
+cat__TenureGroup_13-24 Months,0.0014849851581226375
+cat__PhoneService_Yes,0.0014786476762849044
+cat__DeviceProtection_Yes,0.0012874574113320046

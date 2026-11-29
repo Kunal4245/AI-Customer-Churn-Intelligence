@@ -1,0 +1,53 @@
+Feature,SHAP_Value,Impact
+num__IsLongTermContract,-0.07387901711528658,Decreases Churn Risk
+num__tenure,-0.07369197203000517,Decreases Churn Risk
+cat__Contract_Two year,-0.06888702751480837,Decreases Churn Risk
+cat__Contract_Month-to-month,-0.06253742287958243,Decreases Churn Risk
+num__TotalCharges,-0.037714306982054496,Decreases Churn Risk
+cat__OnlineSecurity_No,-0.03415997926358093,Decreases Churn Risk
+cat__TechSupport_No,-0.025606494504670237,Decreases Churn Risk
+cat__TenureGroup_0-12 Months,-0.0222539343666764,Decreases Churn Risk
+cat__TenureGroup_49-72 Months,-0.022030697743232935,Decreases Churn Risk
+cat__InternetService_Fiber optic,0.01956085333442516,Increases Churn Risk
+cat__OnlineSecurity_Yes,-0.01634597995338859,Decreases Churn Risk
+cat__Contract_One year,-0.016325610679499555,Decreases Churn Risk
+num__ServicesCount,-0.015255547466770398,Decreases Churn Risk
+cat__PaymentMethod_Electronic check,-0.012962828544633468,Decreases Churn Risk
+cat__OnlineBackup_No,-0.012296735019038468,Decreases Churn Risk
+cat__TechSupport_Yes,-0.008030342497192188,Decreases Churn Risk
+cat__InternetService_DSL,0.006923238109226457,Increases Churn Risk
+cat__Dependents_Yes,-0.006890762188836347,Decreases Churn Risk
+cat__Dependents_No,-0.00639236850768612,Decreases Churn Risk
+cat__OnlineBackup_Yes,-0.005743292023801449,Decreases Churn Risk
+cat__DeviceProtection_No,-0.0055981068819618346,Decreases Churn Risk
+cat__PaymentMethod_Credit card (automatic),-0.004958141824760792,Decreases Churn Risk
+num__AverageMonthlySpend,0.004911274371681149,Increases Churn Risk
+cat__StreamingTV_Yes,0.00343259243232649,Increases Churn Risk
+num__MonthlyCharges,-0.0031531965253332084,Decreases Churn Risk
+cat__Partner_Yes,-0.0029215832840967736,Decreases Churn Risk
+cat__Partner_No,-0.002775596154643966,Decreases Churn Risk
+cat__StreamingMovies_Yes,0.0026675148597058037,Increases Churn Risk
+cat__OnlineBackup_No internet service,0.0022074394218643554,Increases Churn Risk
+cat__PaperlessBilling_Yes,0.002093325993276288,Increases Churn Risk
+cat__StreamingMovies_No,0.0020647877770065487,Increases Churn Risk
+cat__PaperlessBilling_No,0.0020578670498491753,Increases Churn Risk
+cat__StreamingTV_No,0.0018483331828841245,Increases Churn Risk
+cat__StreamingMovies_No internet service,0.0017833821590920046,Increases Churn Risk
+cat__InternetService_No,0.001727026145631187,Increases Churn Risk
+cat__TechSupport_No internet service,0.00165446430736098,Increases Churn Risk
+num__SeniorCitizen,-0.0016336544304850216,Decreases Churn Risk
+cat__PaymentMethod_Bank transfer (automatic),-0.0015412528992552975,Decreases Churn Risk
+cat__MultipleLines_No,0.0014448921895441516,Increases Churn Risk
+cat__StreamingTV_No internet service,0.00135496007675569,Increases Churn Risk
+cat__DeviceProtection_Yes,-0.001163744723420724,Decreases Churn Risk
+cat__DeviceProtection_No internet service,0.0010519707779321067,Increases Churn Risk
+cat__OnlineSecurity_No internet service,0.0008600090027351504,Increases Churn Risk
+cat__gender_Female,0.000681864971191386,Increases Churn Risk
+cat__TenureGroup_13-24 Months,-0.0006419502382297442,Decreases Churn Risk
+cat__PaymentMethod_Mailed check,0.0006158019782557197,Increases Churn Risk
+cat__gender_Male,0.0004832842171248722,Increases Churn Risk
+cat__TenureGroup_25-48 Months,-0.0004522456876711748,Decreases Churn Risk
+cat__MultipleLines_No phone service,-0.0002769313959375417,Decreases Churn Risk
+cat__PhoneService_Yes,-0.00025526573162877136,Decreases Churn Risk
+cat__MultipleLines_Yes,0.00019699836491654743,Increases Churn Risk
+cat__PhoneService_No,-0.00017138905612518887,Decreases Churn Risk
