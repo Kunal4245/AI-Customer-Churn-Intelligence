@@ -9,23 +9,17 @@ This project analyzes telecom customer data, predicts customer churn using Machi
 
 ## Dashboard Screenshots
 
-### Dashboard View 1
-![Dashboard 1](screenshots/dashboard_01.png)
+![Dashboard 1](./screenshots/dashboard_01.png)
 
-### Dashboard View 2
-![Dashboard 2](screenshots/dashboard_02.png)
+![Dashboard 2](./screenshots/dashboard_02.png)
 
-### Dashboard View 3
-![Dashboard 3](screenshots/dashboard_03.png)
+![Dashboard 3](./screenshots/dashboard_03.png)
 
-### Dashboard View 4
-![Dashboard 4](screenshots/dashboard_04.png)
+![Dashboard 4](./screenshots/dashboard_04.png)
 
-### Dashboard View 5
-![Dashboard 5](screenshots/dashboard_05.png)
+![Dashboard 5](./screenshots/dashboard_05.png)
 
-### Dashboard View 6
-![Dashboard 6](screenshots/dashboard_06.png)
+![Dashboard 6](./screenshots/dashboard_06.png)
 
 ## Technologies Used
 
